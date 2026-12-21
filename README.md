@@ -1,7 +1,7 @@
 # Hi, I'm Lawrence Gonzales 👋
 
 **IT Student** | Philippines  
-Dean's List student building practical applications with **Python, C++, Java, HTML, and CSS**. Focused on clean logic, problem-solving, and writing code I can actually defend and explain.
+Student building practical applications with **Python, C++, Java, HTML, CSS, etc.**.
 
 ---
 
