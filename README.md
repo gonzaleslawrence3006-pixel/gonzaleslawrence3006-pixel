@@ -7,7 +7,7 @@ Student building practical applications with **Python, C++, Java, HTML, CSS, etc
 
 ### 🚀 Featured Projects
 
-* **[DiscPro](https://github.com/gonzaleslawrence3006-pixel/DiscPro)** (`HTML / CSS`)  
+* **[DiscPro](https://github.com/gonzaleslawrence3006-pixel/DiscPro)** (`HTML / JAVA`)  
   A multi-vendor near-expiry discount system designed for local small businesses and communities.
 * **[Disk-Scheduling-Simulator](https://github.com/gonzaleslawrence3006-pixel/Disk-Scheduling-Simulator)** (`Python`)  
   An interactive simulator demonstrating operating system disk scheduling algorithms (Platform Tech Final Project).
